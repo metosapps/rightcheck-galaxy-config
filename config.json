@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "config_revision": 1,
+  "config_revision": 2,
   "package_name": "com.scan_qr_google_samsung.qr_reader_rightcheck",
   "global": {
     "maintenance_mode": false,
@@ -26,17 +26,17 @@
     "advanced_generator_enabled": true
   },
   "kill_switches": {
-    "ads_enabled": false,
+    "ads_enabled": true,
     "iap_enabled": true
   },
   "ads": {
     "mode": "production",
     "production_approved": true,
-    "enabled": false,
+    "enabled": true,
     "provider": "admob",
     "pro_users_see_ads": false,
     "app_open": {
-      "enabled": false,
+      "enabled": true,
       "cold_start_enabled": false,
       "resume_enabled": true,
       "first_show_delay_seconds": 8,
@@ -46,7 +46,7 @@
       "max_per_day": 6
     },
     "interstitial": {
-      "enabled": false,
+      "enabled": true,
       "first_show_after_scans": 3,
       "every_n_scans": 5,
       "cooldown_seconds": 120,
@@ -55,7 +55,7 @@
       "show_delay_seconds": 0
     },
     "native": {
-      "enabled": false,
+      "enabled": true,
       "scanner_enabled": true,
       "result_enabled": true,
       "generator_enabled": true,
@@ -63,11 +63,11 @@
       "refresh_seconds": 0
     },
     "admob": {
-      "app_open_android": "",
+      "app_open_android": "ca-app-pub-3289974964220873/2893966967",
       "app_open_ios": "",
-      "interstitial_android": "",
+      "interstitial_android": "ca-app-pub-3289974964220873/4207048632",
       "interstitial_ios": "",
-      "native_android": "",
+      "native_android": "ca-app-pub-3289974964220873/8391057413",
       "native_ios": ""
     }
   }

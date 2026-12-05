@@ -1,0 +1,74 @@
+{
+  "schema_version": 2,
+  "config_revision": 1,
+  "package_name": "com.scan_qr_google_samsung.qr_reader_rightcheck",
+  "global": {
+    "maintenance_mode": false,
+    "maintenance_message": "Service is temporarily unavailable."
+  },
+  "android": {
+    "min_supported_version_code": 1,
+    "latest_version_code": 3,
+    "update_mode": "none",
+    "update_url": "https://galaxystore.samsung.com/detail/com.scan_qr_google_samsung.qr_reader_rightcheck"
+  },
+  "links": {
+    "support_email": "apps@appsmodule.com",
+    "privacy_policy": "https://qr-code-scanner-rightcheck.ais-life-5025.chatgpt.site/privacy/",
+    "terms": "https://qr-code-scanner-rightcheck.ais-life-5025.chatgpt.site/terms/"
+  },
+  "features": {
+    "iap_enabled": true,
+    "gallery_scan_enabled": true,
+    "batch_scan_enabled": true,
+    "history_transfer_enabled": true,
+    "product_search_enabled": true,
+    "advanced_generator_enabled": true
+  },
+  "kill_switches": {
+    "ads_enabled": false,
+    "iap_enabled": true
+  },
+  "ads": {
+    "mode": "production",
+    "production_approved": true,
+    "enabled": false,
+    "provider": "admob",
+    "pro_users_see_ads": false,
+    "app_open": {
+      "enabled": false,
+      "cold_start_enabled": false,
+      "resume_enabled": true,
+      "first_show_delay_seconds": 8,
+      "resume_min_background_seconds": 30,
+      "cooldown_seconds": 600,
+      "max_per_session": 2,
+      "max_per_day": 6
+    },
+    "interstitial": {
+      "enabled": false,
+      "first_show_after_scans": 3,
+      "every_n_scans": 5,
+      "cooldown_seconds": 120,
+      "max_per_session": 3,
+      "max_per_day": 10,
+      "show_delay_seconds": 0
+    },
+    "native": {
+      "enabled": false,
+      "scanner_enabled": true,
+      "result_enabled": true,
+      "generator_enabled": true,
+      "show_delay_seconds": 0,
+      "refresh_seconds": 0
+    },
+    "admob": {
+      "app_open_android": "",
+      "app_open_ios": "",
+      "interstitial_android": "",
+      "interstitial_ios": "",
+      "native_android": "",
+      "native_ios": ""
+    }
+  }
+}
